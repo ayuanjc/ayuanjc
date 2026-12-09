@@ -25,6 +25,17 @@
 | **[KARDSHELP](https://github.com/ayuanjc/KARDSHELP)** | KARDS 卡组缺卡检查与天梯环境助手：离线运行、一键读取收藏、中英双语界面。 | Electron · JavaScript · UE4SS |
 | **[humanlike-companion](https://github.com/ayuanjc/humanlike-companion)** | 可复现的调试笔记：怎么让 AI 虚拟陪伴更像人，涵盖人设设计与提示词工程。 | 大模型 · 提示词工程 |
 
+## 🤝 开源贡献
+
+**[SpektraLab](https://github.com/JamesQiu2005/SpektraLab)**：胶片与相纸模拟器（SwiftUI + Metal/C++ 渲染引擎）。我参与了 **Windows / Linux 移植**，主要负责 Windows 构建和 CI：
+
+- [`d825d74`](https://github.com/ayuanjc/SpektraLab/commit/d825d74) 用 MSVC 编译渲染引擎，并在 `windows-2022` 上跑 CTest
+- [`7766b84`](https://github.com/ayuanjc/SpektraLab/commit/7766b84) 修复 Windows 编译错误：避开 `rpcndr.h` 里的 `small` 宏，重命名 `meter_frame` 的字段
+- [`5c8862d`](https://github.com/ayuanjc/SpektraLab/commit/5c8862d) 在没有 Vulkan loader 的 CI 机器上跳过依赖它的测试套件
+- [`53299f7`](https://github.com/ayuanjc/SpektraLab/commit/53299f7) Vulkan：设备丢失（device lost）后在分配资源前拒绝新任务
+- [`837270f`](https://github.com/ayuanjc/SpektraLab/commit/837270f) macOS 版本缺少 tag 时，为 Windows 构建单独发布 release
+- [`efb35f2`](https://github.com/ayuanjc/SpektraLab/commit/efb35f2) 防止普通 push 取消正在进行的发布流程
+
 ## 🛠️ 技术栈
 
 **语言：** Python · JavaScript · Shell · C/C++（嵌入式）

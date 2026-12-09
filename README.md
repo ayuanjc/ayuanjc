@@ -25,6 +25,17 @@ I like building things that go all the way down: from an LLM-powered web app, to
 | **[KARDSHELP](https://github.com/ayuanjc/KARDSHELP)** | Offline deck-gap checker and ladder meta companion for KARDS, with one-click collection read and bilingual UI. | Electron · JavaScript · UE4SS |
 | **[humanlike-companion](https://github.com/ayuanjc/humanlike-companion)** | Reproducible field notes on making an AI companion feel human: persona design and prompt engineering. | LLM · prompt engineering |
 
+## 🤝 Open-source contributions
+
+**[SpektraLab](https://github.com/JamesQiu2005/SpektraLab)** — a film and print simulator (SwiftUI + Metal/C++ engine). I worked on the **Windows / Linux port**, mostly the Windows build and CI:
+
+- [`d825d74`](https://github.com/ayuanjc/SpektraLab/commit/d825d74) compile the engine with MSVC and run CTest on `windows-2022`
+- [`7766b84`](https://github.com/ayuanjc/SpektraLab/commit/7766b84) fix a Windows build break: rename `meter_frame`'s `frame` away from `rpcndr.h`'s `small` macro
+- [`5c8862d`](https://github.com/ayuanjc/SpektraLab/commit/5c8862d) hold back test suites that need a Vulkan loader on CI runners without one
+- [`53299f7`](https://github.com/ayuanjc/SpektraLab/commit/53299f7) Vulkan: refuse work before allocating once the device is lost
+- [`837270f`](https://github.com/ayuanjc/SpektraLab/commit/837270f) give the Windows build its own release when the macOS tag is missing
+- [`efb35f2`](https://github.com/ayuanjc/SpektraLab/commit/efb35f2) stop a push from cancelling a release dispatch
+
 ## 🛠️ What I work with
 
 **Languages:** Python · JavaScript · Shell · C/C++ (embedded)
