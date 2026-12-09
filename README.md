@@ -50,5 +50,4 @@ I like building things that go all the way down: from an LLM-powered web app, to
 
 ## 📫 Reach me
 
-- Website: [ayuanjc.online](https://ayuanjc.online)
 - Email: [ayuanjc@stu.zcst.edu.cn](mailto:ayuanjc@stu.zcst.edu.cn)

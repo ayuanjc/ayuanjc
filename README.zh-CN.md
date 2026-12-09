@@ -50,5 +50,4 @@
 
 ## 📫 联系我
 
-- 网站：[ayuanjc.online](https://ayuanjc.online)
 - 邮箱：[ayuanjc@stu.zcst.edu.cn](mailto:ayuanjc@stu.zcst.edu.cn)
