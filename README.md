@@ -27,13 +27,13 @@ I like building things that go all the way down: from an LLM-powered web app, to
 
 ## 🤝 Open-source contributions
 
-**[SpektraLab](https://github.com/JamesQiu2005/SpektraLab)**: a spectral film and print simulator (SwiftUI + Metal/C++ engine, with a Vulkan port for Windows/Linux). I work on the **Windows side**, from a real low-end failure case (RTX 5060 Laptop, 8 GB) and my own medium-format files (FUJIFILM GFX50S II, up to 204 MP pixel-shift).
+**[SpektraLab](https://github.com/JamesQiu2005/SpektraLab)**: a spectral film and print simulator (SwiftUI + Metal/C++ engine, with a Vulkan port for Windows/Linux). I work on the **Windows side** (3 PRs merged), from a real low-end failure case (RTX 5060 Laptop, 8 GB) and my own medium-format files (FUJIFILM GFX50S II, up to 204 MP pixel-shift).
 
 - **[#62](https://github.com/JamesQiu2005/SpektraLab/issues/62)**: traced a GPU crash (TDR → `VK_ERROR_DEVICE_LOST`) on an 86 MP frame to the Vulkan backend's submission shape (a full queue round-trip per node), not the frame size.
-- **[#64](https://github.com/JamesQiu2005/SpektraLab/pull/64)**: PR that latches a lost Vulkan device instead of driving it for the rest of the session.
+- **[#64](https://github.com/JamesQiu2005/SpektraLab/pull/64)** · merged: PR that latches a lost Vulkan device instead of driving it for the rest of the session.
 - **[#65](https://github.com/JamesQiu2005/SpektraLab/issues/65)**: found that the MSVC toolchain was never compiled by CI, and the two MSVC-only build failures hiding behind it.
-- **[#66](https://github.com/JamesQiu2005/SpektraLab/pull/66)**: PR that states the C++ standard so MSVC can build the tree (233/233 build steps, 33/33 CTest).
-- **[#91](https://github.com/JamesQiu2005/SpektraLab/pull/91)**: PR that adds an MSVC + CTest job on `windows-2022`. Its first runs caught a build break already sitting on the branch.
+- **[#66](https://github.com/JamesQiu2005/SpektraLab/pull/66)** · merged: PR that states the C++ standard so MSVC can build the tree (233/233 build steps, 33/33 CTest).
+- **[#91](https://github.com/JamesQiu2005/SpektraLab/pull/91)** · merged: PR that adds an MSVC + CTest job on `windows-2022`. Its first runs caught a build break already sitting on the branch.
 
 ## 🛠️ What I work with
 
