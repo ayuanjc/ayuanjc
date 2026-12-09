@@ -27,14 +27,13 @@
 
 ## 🤝 开源贡献
 
-**[SpektraLab](https://github.com/JamesQiu2005/SpektraLab)**：胶片与相纸模拟器（SwiftUI + Metal/C++ 渲染引擎）。我参与了 **Windows / Linux 移植**，主要负责 Windows 构建和 CI：
+**[SpektraLab](https://github.com/JamesQiu2005/SpektraLab)**：基于光谱计算的胶片与相纸模拟器（SwiftUI + Metal/C++ 渲染引擎，Windows/Linux 走 Vulkan 移植）。我负责 **Windows 这一侧**，测试用的是真实的低端出错环境（RTX 5060 笔记本，8 GB 显存）和我自己的中画幅文件（富士 GFX50S II，像素位移最高 2 亿像素）。
 
-- [`d825d74`](https://github.com/ayuanjc/SpektraLab/commit/d825d74) 用 MSVC 编译渲染引擎，并在 `windows-2022` 上跑 CTest
-- [`7766b84`](https://github.com/ayuanjc/SpektraLab/commit/7766b84) 修复 Windows 编译错误：避开 `rpcndr.h` 里的 `small` 宏，重命名 `meter_frame` 的字段
-- [`5c8862d`](https://github.com/ayuanjc/SpektraLab/commit/5c8862d) 在没有 Vulkan loader 的 CI 机器上跳过依赖它的测试套件
-- [`53299f7`](https://github.com/ayuanjc/SpektraLab/commit/53299f7) Vulkan：设备丢失（device lost）后在分配资源前拒绝新任务
-- [`837270f`](https://github.com/ayuanjc/SpektraLab/commit/837270f) macOS 版本缺少 tag 时，为 Windows 构建单独发布 release
-- [`efb35f2`](https://github.com/ayuanjc/SpektraLab/commit/efb35f2) 防止普通 push 取消正在进行的发布流程
+- **[#62](https://github.com/JamesQiu2005/SpektraLab/issues/62)**：定位了 8600 万像素照片导致的 GPU 崩溃（TDR → `VK_ERROR_DEVICE_LOST`），根因是 Vulkan 后端每个节点都整队列往返一次的提交方式，而不是照片太大。
+- **[#64](https://github.com/JamesQiu2005/SpektraLab/pull/64)**：PR，Vulkan 设备丢失后锁定状态，不再继续往失效的设备上提交任务。
+- **[#65](https://github.com/JamesQiu2005/SpektraLab/issues/65)**：发现 CI 从来没有用 MSVC 编译过这棵代码树，并找出了藏在后面的两个 MSVC 专属编译错误。
+- **[#66](https://github.com/JamesQiu2005/SpektraLab/pull/66)**：PR，在 CMake 里明确 C++17 标准，让 MSVC 能完整编译（233/233 构建步骤，33/33 CTest 通过）。
+- **[#91](https://github.com/JamesQiu2005/SpektraLab/pull/91)**：PR，新增 `windows-2022` 上的 MSVC 编译 + CTest 任务，首次运行就抓到了分支上已存在的编译错误。
 
 ## 🛠️ 技术栈
 
