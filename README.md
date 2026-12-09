@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></p>
+
 <h1 align="center">Hi, I'm Yuan 👋</h1>
 
 <p align="center">
@@ -40,7 +42,3 @@ I like building things that go all the way down: from an LLM-powered web app, to
 
 - Website: [ayuanjc.online](https://ayuanjc.online)
 - X: [@Ayunnjc070601](https://x.com/Ayunnjc070601)
-
----
-
-<sub>你好！我是袁梓睿，珠海科技学院计算机科学与技术专业的本科生，喜欢做 AI 工具、折腾硬件，也拍胶片。</sub>
